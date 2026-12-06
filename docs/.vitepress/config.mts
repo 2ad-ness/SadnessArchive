@@ -78,7 +78,7 @@ export default defineConfig({
   lastUpdated: false,
   cleanUrls: true,
   appearance: true,
-  base: baseUrl,
+  base: '/SadnessArchive/',
   scrollOffset: { selector: '.fmhy-scroll-inset', padding: 0 },
   srcExclude: ['README.md', 'public/single-page.md', 'single-page'],
   ignoreDeadLinks: true,
