@@ -19,9 +19,9 @@ import type { DefaultTheme } from 'vitepress'
 // @unocss-include
 
 export const meta = {
-  name: 'freemediaheckyeah',
+  name: 'Sadness Archive',
   description: 'The largest collection of free stuff on the internet!',
-  hostname: 'https://fmhy.net',
+  hostname: 'https://github.com/2ad-ness/SadnessArchive',
   keywords: ['stream', 'movies', 'gaming', 'reading', 'anime'],
   build: {
     api: true,
@@ -157,7 +157,7 @@ export const commitRef =
 export const feedback = `<a href="/feedback" class="feedback-footer">Made with ❤</a>`
 
 export const socialLinks: DefaultTheme.SocialLink[] = [
-  { icon: 'github', link: 'https://github.com/fmhy/edit' },
+  { icon: 'github', link: 'https://github.com/2ad-ness/SadnessArchive' },
   { icon: 'discord', link: '/other/discord' },
   {
     icon: 'reddit',
