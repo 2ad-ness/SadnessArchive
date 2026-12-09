@@ -111,6 +111,10 @@
     "title": "Unsafe Sites",
     "description": "Unsafe/harmful sites to avoid."
   },
+  "steam-tools.md": {
+    "title": "A Collection of Steam Tools",
+    "description": "A useful collection of great tools for Steam around the web."
+  },
   "recently-removed.md": {
     "title": "Recently Removed Sites",
     "description": "List of sites recently removed from the wiki"

@@ -229,8 +229,48 @@ function selectType(type: FeedbackType['type']) {
   selectedOption.value = getFeedbackOption(type)!
 }
 
+const BLOCKED_TERMS = ['nigger']
+
+function normalizeForFilter(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/0/g, 'o')
+    .replace(/[1!|]/g, 'i')
+    .replace(/3/g, 'e')
+    .replace(/4/g, 'a')
+    .replace(/5/g, 's')
+    .replace(/7/g, 't')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function containsBlockedTerm(text: string): boolean {
+  const normalized = normalizeForFilter(text)
+  if (!normalized) return false
+
+  return BLOCKED_TERMS.some((rawTerm) => {
+    const term = normalizeForFilter(rawTerm)
+    if (!term) return false
+    const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    return new RegExp(`(^|\\s)${escaped}(?=\\s|$)`).test(normalized)
+  })
+}
+
+const DISCORD_WEBHOOK_URL = import.meta.env.VITE_DISCORD_WEBHOOK_URL
+
 async function handleSubmit() {
   const cooldown = getRateLimitCooldown()
+  const candidateText = [
+    feedback.message,
+    feedback.selectedLine ?? '',
+    feedback.contact ?? ''
+  ].join('\n')
+
+  if (containsBlockedTerm(candidateText)) {
+    error.value = 'Please remove inappropriate language before submitting.'
+    return
+  }
   if (cooldown > 0) {
     error.value = `Too Many Requests. Try again in ${cooldown}s.`
     return
@@ -243,34 +283,59 @@ async function handleSubmit() {
     ? `> ${feedback.selectedLine}\n\n${feedback.message}`
     : feedback.message
 
-  const body: FeedbackType = {
-    message: finalMessage,
-    type: feedback.type!,
-    page: feedback.page,
-    ...(props.heading && { heading: props.heading }),
-    ...(feedback.contact && { contact: feedback.contact })
+  const fields = [
+    { name: 'Type', value: feedback.type ?? 'unknown', inline: true },
+    { name: 'Page', value: `\`${feedback.page}\``, inline: true }
+  ]
+
+  if (props.heading) {
+    fields.push({ name: 'Section', value: props.heading, inline: true })
+  }
+
+  if (feedback.contact?.trim()) {
+    fields.push({
+      name: 'Contact',
+      value: feedback.contact.trim(),
+      inline: false
+    })
+  }
+
+  const payload = {
+    embeds: [
+      {
+        title: 'New Feedback',
+        description: finalMessage.slice(0, 4096),
+        fields,
+        timestamp: new Date().toISOString()
+      }
+    ]
   }
 
   recordSubmission()
 
   try {
-    const response = await fetch('https://api.fmhy.net/feedback', {
+    const response = await fetch(DISCORD_WEBHOOK_URL, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
       },
-      body: JSON.stringify(body)
+      body: JSON.stringify(payload)
     })
 
-    const data = await response.json()
-    if (!response.ok || data.error) {
-      error.value = data.message || data.error || 'Failed to send feedback'
+    if (!response.ok) {
+      let message = `Failed to send feedback (${response.status})`
+      try {
+        const data = await response.json()
+        message = data.message || message
+      } catch {
+        // Ignore non-JSON error bodies
+      }
+      error.value = message
       return
     }
-    if (data.status === 'ok') {
-      rememberContact(feedback.contact?.trim() ?? '')
-      success.value = true
-    }
+
+    rememberContact(feedback.contact?.trim() ?? '')
+    success.value = true
   } catch (err) {
     error.value =
       err instanceof Error ? err.message : 'An unexpected error occurred'

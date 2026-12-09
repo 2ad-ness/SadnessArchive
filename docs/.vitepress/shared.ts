@@ -190,7 +190,10 @@ export const nav: DefaultTheme.NavItem[] = [
       { text: '💬 Feedback', link: '/feedback' },
       { text: '💾 Backups', link: '/other/backups' },
       { text: '📖 Piracy Glossary', link: 'https://fluffle.cc/piracyglossary' },
-      { text: '🕊️ SFW FMHY', link: 'https://fmhy.vencat.dev/other/backups#sfw-instances' },
+      {
+        text: '🕊️ SFW FMHY',
+        link: 'https://fmhy.vencat.dev/other/backups#sfw-instances'
+      },
       {
         text: '🏷️ FMHY Badge',
         link: 'https://jmcrafter26.github.io/badges/cozy/?search=fmhy'
@@ -335,6 +338,10 @@ export const sidebar: DefaultTheme.Sidebar | DefaultTheme.NavItemWithLink[] = [
             link: 'https://rentry.org/NSFW-Checkpoint'
           }
         : {},
+      {
+        text: '<span class="i-twemoji:package"></span> Collection of Steam Tools',
+        link: '/steam-tools'
+      },
       {
         text: '<span class="i-twemoji:warning"></span> Unsafe Sites',
         link: '/unsafe'
