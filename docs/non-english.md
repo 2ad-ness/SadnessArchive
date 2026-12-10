@@ -214,6 +214,9 @@
 * [VmoMusic](https://t.me/VmoMusic) - Audio / FLAC
 * [feiku6](https://www.feiku6.com/) - Books / Reading / Listening
 * [Salty Leo](https://tstrs.me/search) - Books / Fiction / Non-Fiction / Downloading
+* [⁠PanDownloader](https://pandownloader.com/) - File Downloader / Baidu Netdisk / Quark Drive / CSDN
+
+
 
 ## ▷ Torrenting / 下载种子
 
@@ -476,6 +479,7 @@
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Extensions](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)
 * [frembed](https://frembed.uno/) - Movies / TV / Anime / Dub
 * [Movix](https://movix.online/) - Movies / TV / Anime
+* [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Movies / TV / Anime
 * [dulourd](https://www.dulourd.boo/) - Movies / TV / Geoblocked
 * [⁠Bowd](https://bowdtv.com/) - Movies / TV / Live TV
 * [Paradise lost.666](https://mfp666.blogspot.com/) - Classic French Movies / TV / Music
@@ -500,6 +504,7 @@
 * [anime-sama](https://anime-sama.to/), [2](https://anime-sama.pw/) - Anime
 * [French Anime](https://french-anime.com/) - Anime / Sub / 1080p
 * [dessinanime](https://dessinanime.cc/) - Cartoons / Anime
+* [Miaw Sports](https://miaw.ltd/) - Live TV / Sports
 * [FSTV](https://fstv.rest/) - Live TV
 * [WITV](https://witv.football/) - Live TV
 * [molotov.tv](https://www.molotov.tv/) - Live TV
@@ -568,7 +573,7 @@
 * ⭐ **[Movie2k](https://movie2k.cx/)** - Movies / TV / Dub
 * ⭐ **[FilmPalast](https://filmpalast.to)** - Movies / TV / Dub / 720p
 * [Kinoking](https://kinoking.cc/) - Movies / TV / Anime / Dub / 1080p
-* [flixfilmplus](https://flixfilmplus.de/) - Movies / TV / Anime / Requires Sign-Up
+* [flixfilmplus](https://flixfilmplus.de/) - Movies / TV / Anime
 * [Filmo](https://filmo.to/) - Movies / TV / Anime / 720p / [Mirrors](https://filmo.domains/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Discord](https://discord.gg/MadMF7xb5q)
 * [megakino3](https://megakino20.com/) - Movies / TV / Anime
@@ -757,6 +762,7 @@
 * [⁠MX Player on Prime](https://www.primevideo.com/collection/streamfree?tr=in) - Movies / TV / Free w/ Ads
 * [IndianCine](https://indiancine.ma/) - Indian Short / Classic Movies
 * [⁠Anixo](https://anixohindi.cc/) - Anime
+* [⁠AniDisk](https://anidisk.org/) - Anime
 * [⁠Anime Sky](https://animesky.app/) - Anime
 * [1XAnime](https://1xanimes.com/) - Anime / [Telegram](https://t.me/onexanimes)
 * [Aniflix](https://aniflix.uno/) - Anime / [Telegram](https://t.me/Aniflix_Anime_Requests)
@@ -856,6 +862,7 @@
 * [AnimeSaturn](https://www.animesaturn.net/) - Anime / Sub / Dub / 1080p / [Mirrors](https://www.animesaturn.me/) / [Telegram](https://t.me/AnimeSaturnRedirect)
 * [AnimeUnity](https://www.animeunity.co/) - Anime / Sub / Dub / 1080p / [Telegram](https://t.me/animeunitytv)
 * [Toonitalia](https://toonitalia.xyz/) - TV / Anime / Sub / Dub
+* [⁠Calciogratis](https://calciogratis.live/) - Live TV / Sports
 * [Arcoiris TV](https://www.arcoiris.tv/) - Italian TV / 720p
 * [Stream4Me](https://guruhitech.com/kodi-on-demand-e-rinato-ora-si-chiama-stream4me-kodi/) - Streaming Kodi Addon
 * [⁠Federica Web Learning](https://federica.eu/) - Courses
@@ -1675,7 +1682,6 @@
 * [kultfilmler](https://kultfilmler.net/) - Movies / TV / Anime
 * [Diziyou](https://www.diziyou.one/) - TV / Sub / Dub / 1080p
 * [Dizibox](https://www.dizibox.live/), [2](https://yabancidizi.news/) - TV / Sub / 1080p
-* [Jet Film izle](https://jetfilmizle.app/) - Movies / Requires VPN
 * [Turkish123](https://turkish123.wtf/) or [Yoturkish](https://yoturkish.to/) - Turkish TV w/ Eng Subs
 * [WebDramaTurkey](https://webdramaturkey2.com/) - Asian Drama
 * [⁠AniHub](https://anihub.com.tr/) - Anime / Region Locked
@@ -1768,7 +1774,7 @@
 * [NGUỒN C](https://phim.nguonc.com/) - Movies / TV / Anime / Sub / Dub / 1080p / [Telegram](https://t.me/+nGQkkhEvZuk5MGI1)
 * [⁠Trạm Phim](https://tramphim.beer/) - Movies / TV / Anime / Sub / Dub / 1080p / 4K / [Threads](https://www.threads.com/@tram_phim) / [Telegram](https://t.me/tramphimorgTV)
 * [AnimeTVN](https://animetvn.gay/) - Anime / Chinese Animation / Sub / 1080p
-* [AnimeVietsub](https://animevietsub.zone/) - Anime / Chinese Animation / Sub / 1080p / [Telegram](https://t.me/animevietsub)
+* [AnimeVietsub](https://animevietsub.zone/) - Anime / Chinese Animation / Sub / 1080p / Geoblocked / [Telegram](https://t.me/animevietsub)
 * [⁠XemTV](https://hd1.xemtv.net/) - Live TV / 720p
 * [HCMUT ⁠Courseware](https://www.hcmut-courseware.org/courses) - Unofficial HCMUT Courses
 
