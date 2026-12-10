@@ -1,11 +1,11 @@
 ---
 title: Welcome
 layout: home
-description: The largest collection of free stuff on the internet!
+description: The largest FMHY fork on the internet!
 
 hero:
-  name: freemediaheckyeah
-  tagline: The largest collection of free stuff on the internet!
+  name: Sadness Archive
+  tagline: The largest FMHY fork on the internet!
   announcement:
     title: December Updates ❄️
     link: /posts/dec-2026
