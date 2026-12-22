@@ -343,6 +343,10 @@ export const sidebar: DefaultTheme.Sidebar | DefaultTheme.NavItemWithLink[] = [
         link: '/steam-tools'
       },
       {
+        text: '<span class="i-twemoji:question-mark"></span> Uncategorized',
+        link: '/uncategorized'
+      },
+      {
         text: '<span class="i-twemoji:warning"></span> Unsafe Sites',
         link: '/unsafe'
       },

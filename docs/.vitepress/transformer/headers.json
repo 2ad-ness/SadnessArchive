@@ -115,6 +115,10 @@
     "title": "A Collection of Steam Tools",
     "description": "A useful collection of great tools for Steam around the web."
   },
+  "uncategorized.md": {
+    "title": "Uncategorized",
+    "description": "Files that don't fit to any category."
+  },
   "recently-removed.md": {
     "title": "Recently Removed Sites",
     "description": "List of sites recently removed from the wiki"
