@@ -1,7 +1,7 @@
 # Contribution Guide
 
 > [!NOTE]
-> Some of these steps are easier if you're in our [Discord](/other/discord). It opens every Friday.
+> Some of these steps are easier if you're in our [Discord](/other/discord).
 
 Here you'll find some general guidelines for those who would like to start contributing. There are multiple ways to do this:
 
@@ -22,10 +22,8 @@ Here you'll find some general guidelines for those who would like to start contr
 - **🌐 Web Browsers** - Good open-source browsers are already listed, so we just accept indexes, privacy-focused, and good mobile ones.
 - **🔻 Leeches** - Unless it's not already listed on existing [Leech Lists](/downloading#debrid-leeches), don't submit these.
 - **🐧 Linux Distros** - Already listed on [Index Sites](/linux-macos#linux-distros).
-- **🌍 Non-English Software** - We don't add non-English software sites (APKs, games, torrents, etc.) unless they have a very good reputation.
 - **🗂️ Coding Libraries** - There are too many of them, and there are better places to find them.
 - **🎲 Mining / Betting Sites** - Don't submit anything related to betting, mining, BINs, CCs, etc.
-- **🎮 Multiplayer Hacks** - Don't submit any hacks or exploits that give an unfair advantage in multiplayer games.
 - **🖥️ Custom Windows ISOs** - We don't recommend people use these.
 
 ### Adding a Site

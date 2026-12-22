@@ -1,6 +1,6 @@
 
 :::info
-Based on [A Collection of Steam Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=451698754).
+Based on [A Collection of Steam Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=451698754). (update from 4 Jul @ 9:13pm)
 
 This guide will provide a collection of websites that can help somehow Steam users.
 I'll be separating by categories with a brief description of each one.
@@ -11,30 +11,16 @@ I'll be separating by categories with a brief description of each one.
 # ► The Best Of
 
 - [Augmented Steam](https://augmentedsteam.com/) - Simply the best extension for Steam, you can check all the great features at website.
-
-
 - [IsThereAnyDeal (ITAD)](http://isthereanydeal.com/) - Compare current games prices for more than 20 stores across several regions as well as various bundles and other special deals. Also with price history, so you can see how often the game goes on sale and what are the historical lowest prices.
-
-
 - [Steam Database (SteamDB)](https://steamdb.info/) - Database for all applications and packages on Steam, including Sales page for all items on sale across Steam, tools to check Steam Status, Broadcasts, VAC & Game Bans, Concurrent Players, Calculator, Browser extension and a lot more.
-
-
 - [ArchiSteamFarm (ASF)](https://github.com/JustArchi/ArchiSteamFarm/) - Allows you to farm steam cards and many other great features. Can use multiple steam accounts simultaneously. Doesn't require and doesn't interfere in any way with Steam client.
 
 # ► Achievements & Rankings
 
 - [Achievement Stats](http://www.achievementstats.com/) - Ranking of users based on points earned by achievements.
-
-
 - [AStats](http://astats.astats.nl/astats/) - Ranking of users based on achievements, games & country.
-
-
 - [Completionist](https://completionist.me/) - Detailed analytics and data visualization for Steam achievements.
-
-
 - [Exophase](https://www.exophase.com/) - See how you rank up against other trophy and achievement hunters, plus stay updated on the latest lists.
-
-
 - [MetaGamerScore](http://www.metagamerscore.com/) - It combines the achievement in many platforms to make sure that everything you do in any game counts towards a total, persistent metascore.
 
 
