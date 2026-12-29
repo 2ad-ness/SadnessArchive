@@ -13,6 +13,7 @@
 * 🌐 **[⁠Faharys](https://t.me/faharys)** - Telegram Channel Index
 * [Aosus](https://discourse.aosus.org/) - FOSS, Privacy & Linux Community / [Matrix](https://matrix.to/#/#aosus:aosus.org) / [Telegram](https://t.me/aosus) / [Discord](https://discord.gg/YJUzEhU955)
 * [AdslGate](https://www.adslgate.com/) - Tech Forum
+* [⁠Masrawy Sat](https://masrawysat.com/) - Satellite / TV / Forum / Sign-Up Required
 * [⁠Elfehrest](https://elfehrest.com/) - Blog Aggregator
 * [ZeroTaxJobs](https://zerotaxjobs.com/) - Software Engineer Jobs
 * [⁠MiraiAnime](https://miraianime.net/) - Anime Subtitles
@@ -471,7 +472,7 @@
 * [⁠Purstream](https://purstream.bot/) - Movies / TV / Anime / [Status](https://purstream.wiki/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Extensions](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)
 * [frembed](https://frembed.blog/) - Movies / TV / Anime / Dub
-* [Movix](https://movix.ninja/) - Movies / TV / Anime
+* [Movix](https://movix.taxi/), [2](https://movix.online/) - Movies / TV / Anime
 * [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Movies / TV / Anime / [Discord](https://discord.gg/miawtv)
 * [dulourd](https://www.dulourd.boo/) - Movies / TV / Geoblocked
 * [⁠Bowd](https://bowdtv.com/) - Movies / TV / Live TV
@@ -1104,7 +1105,6 @@
 * [Legendas.net](https://legendas.net) or [Legenda Oficial](https://legendei.net/) - Subtitles
 * [Educa Mais Brasil](https://www.educamaisbrasil.com.br/enem/guia-enem) - ENEM Study Material
 * [Flutterando](https://github.com/Flutterando/roadmap) - Flutter Guides
-* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Brazilian Sign Language Dictionary
 * [Escola Kids](https://escolakids.uol.com.br) - Kids Learning
 * [Atari2600](https://www.atari2600.com.br) - Browser Emulator
 * [Racha Cuca](https://rachacuca.com.br) - Puzzles / Trivia
